@@ -1,0 +1,8 @@
+{
+  "name": "Nursery Rhyme Emoji Pictionary Maker",
+  "description": "Customize rhymes, emoji icons, layouts, answer key & themes for printable baby shower and kids nursery rhyme emoji pictionary games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
