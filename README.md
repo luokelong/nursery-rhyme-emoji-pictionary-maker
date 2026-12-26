@@ -1,5 +1,7 @@
 # Nursery Rhyme Emoji Pictionary Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 > Customize rhymes, emoji icons, layouts, answer key & themes
 
 Create a crisp, minimalist **Nursery Rhyme Emoji Pictionary** game sheet and matching host answer key right in your browser—ready in seconds for baby showers, kids birthday parties, classrooms, and family game nights. Personalize your headings, pick from 30 classic nursery rhymes, switch between full-page sheets and paper-saving 2-up half-sheet cards, and download a 100% vector PDF for US Letter or A4 printers.
